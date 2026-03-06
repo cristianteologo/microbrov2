@@ -1,0 +1,5 @@
+{
+  "name": "microbro",
+  "description": "A glassmorphic floating microphone button with spring animations, dynamic transparency, and haptic feedback.",
+  "requestFramePermissions": []
+}
